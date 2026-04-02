@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Focus Mode Pro</title>
+<link rel="stylesheet" href="style/styles.css">
+</head>
+
+<body>
+
+<h1>🧠 Focus Mode Pro</h1>
+
+<div class="container">
+
+  <div class="card">
+    <h2 id="timerLabel">🧠 Focus Mode</h2>
+    <h1 id="timer">25:00</h1>
+    <div class="progress-container">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+    <button class="timer-btn" onclick="startFocusSession()">Start Focus</button>
+    <button class="timer-btn" onclick="startShortBreak()">☕ Short Break (5m)</button>
+    <button class="timer-btn" onclick="startLongBreak()">🌙 Long Break (15m)</button>
+    <button id="pauseBtn" onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+  <div class="card">
+    <h2>📊 Stats</h2>
+    <p>🎯 Sessions: <span id="sessions">0</span></p>
+    <p>⏳ Total Focus: <span id="totalTime">0</span> min</p>
+    <p>☕ Breaks: <span id="breaks">0</span></p>
+    <button id="soundBtn" onclick="toggleSound()" style="background: #4CAF50;">🔊 Sound On</button>
+  </div>
+
+  <div class="card">
+    <h2>🚫 Distractions</h2>
+    <input id="siteInput" placeholder="Enter site">
+    <button onclick="addSite()">Add</button>
+    <ul id="siteList"></ul>
+  </div>
+
+  <div class="card">
+    <h2>✅ Today's Tasks</h2>
+    <input id="taskInput" placeholder="Add a task...">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <div class="card">
+    <h2>🤖 Smart AI</h2>
+    <p id="suggestion">Loading...</p>
+  </div>
+
+  <div class="card">
+    <h2>🌙 Mode</h2>
+    <button onclick="toggleMode()">Toggle Dark</button>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
